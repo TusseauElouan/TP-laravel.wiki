@@ -4,7 +4,7 @@ Nomenclature:
 
 User Story <Module>  <Numéro> : <Nom du US>
 
-User Story Calendrier 1 : Accéder à la Vue du Calendrier
+## User Story Calendrier 1 : Accéder à la Vue du Calendrier
 Valeur métier : 3
 En tant qu’utilisateur, je veux pouvoir accéder à la vue du calendrier pour visualiser les absences et présences de l’équipe.
 Règle de gestion
@@ -14,7 +14,7 @@ Un bouton "Calendrier" est disponible sur le menu.
 En cliquant sur le bouton "Calendrier", l’utilisateur accède à la vue du calendrier.
 
 
-User Story Calendrier  2 : Visualiser les Absences et Présences
+## User Story Calendrier  2 : Visualiser les Absences et Présences
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir voir les absences et présences de chaque membre de l’équipe dans le calendrier pour mieux gérer les disponibilités.
 Règle de gestion
@@ -25,7 +25,7 @@ Les jours d’absence apparaissent en rouge et les jours de présence en vert po
 Une icône d'absence ou de présence est visible pour chaque jour dans le calendrier.
 
 
-User Story Calendrier 3 : Ajouter un Événement au Calendrier
+## User Story Calendrier 3 : Ajouter un Événement au Calendrier
 Valeur métier : 5
 En tant qu’utilisateur, je veux pouvoir ajouter un événement (tâche, réunion, visioconférence) au calendrier pour organiser les activités de l’équipe.
 Règle de gestion
@@ -35,7 +35,7 @@ Un bouton "Ajouter un événement" est disponible sur la vue du calendrier.
 En cliquant sur "Ajouter un événement", un formulaire de création d'événement s’ouvre.
 
 
-User Story Calendrier  4 : Choisir le Type d’Événement
+## User Story Calendrier  4 : Choisir le Type d’Événement
 Valeur métier : 3
 En tant qu’utilisateur, je veux pouvoir choisir le type d’événement (tâche, réunion, visioconférence) lors de la création pour adapter l’organisation de l’équipe.
 Règle de gestion
@@ -45,7 +45,7 @@ Le formulaire de création d’événement affiche un menu déroulant pour séle
 L’utilisateur peut choisir entre "Tâche", "Réunion", et "Visioconférence".
 
 
-User Story Calendrier 5 : Définir la Date et l’Heure de l’Événement
+## User Story Calendrier 5 : Définir la Date et l’Heure de l’Événement
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir spécifier la date et l’heure d’un événement pour l’organiser dans le calendrier.
 Règle de gestion
@@ -55,7 +55,7 @@ Le formulaire affiche un champ "Date" pour sélectionner le jour de l’événem
 Le formulaire affiche un champ "Heure" pour indiquer l'heure de début de l’événement.
 
 
-User Story Calendrier 6 : Attribuer des Participants à un Événement
+## User Story Calendrier 6 : Attribuer des Participants à un Événement
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir attribuer des membres de l’équipe à un événement pour organiser leur participation.
 Règle de gestion
@@ -65,7 +65,7 @@ Le formulaire affiche une liste de membres de l’équipe avec cases à cocher p
 L’utilisateur peut cocher un ou plusieurs membres pour les assigner à l’événement.
 
 
-User Story Calendrier  7 : Confirmer l’Ajout de l’Événement
+## User Story Calendrier  7 : Confirmer l’Ajout de l’Événement
 Valeur métier : 3
 En tant qu’utilisateur, je veux pouvoir confirmer la création d’un événement afin de l’ajouter au calendrier de manière définitive.
 Règle de gestion
@@ -75,7 +75,7 @@ Le formulaire de création d’événement inclut un bouton "Confirmer" pour fin
 En cliquant sur "Confirmer", l’événement est ajouté au calendrier et apparaît visuellement.
 
 
-User Story Calendrier 8 : Recevoir une Notification lors de l’Assignation d’un Événement
+## User Story Calendrier 8 : Recevoir une Notification lors de l’Assignation d’un Événement
 Valeur métier : 4
 En tant que membre de l’équipe, je veux recevoir une notification lorsqu’un événement m’est assigné pour être informé de mes responsabilités.
 Règle de gestion
@@ -85,7 +85,7 @@ Après confirmation de l’événement, une notification est envoyée aux partic
 La notification indique le type d’événement, la date, l’heure et les détails nécessaires.
 
 
-User Story Calendrier 9 : Visualiser les Événements Assignés
+## User Story Calendrier 9 : Visualiser les Événements Assignés
 Valeur métier : 4
 En tant que membre de l’équipe, je veux pouvoir voir les événements auxquels je suis assigné dans le calendrier pour organiser mon emploi du temps.
 Règle de gestion
@@ -95,7 +95,7 @@ Les événements auxquels un membre est assigné sont visibles dans son calendri
 Les événements sont affichés avec le type (tâche, réunion, visioconférence) et les détails associés.
 
 
-User Story Calendrier 10 : Vérifier la Disponibilité d’un Membre Avant l’Assignation
+## User Story Calendrier 10 : Vérifier la Disponibilité d’un Membre Avant l’Assignation
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir vérifier la disponibilité des membres de l’équipe avant d’assigner un événement pour éviter les conflits d’emploi du temps.
 Règle de gestion
@@ -104,7 +104,7 @@ Critères d'acceptation
 Lors de la création d’un événement, une option "Vérifier la disponibilité" est disponible pour chaque membre.
 L’utilisateur peut voir la disponibilité de chaque membre avant de le sélectionner pour l’événement.
 
-User Story Calendrier  11 : Ouvrir le Formulaire de Création d’Événement
+## User Story Calendrier  11 : Ouvrir le Formulaire de Création d’Événement
 Valeur métier : 3
 En tant qu’utilisateur, je veux pouvoir ouvrir le formulaire de création d’événement pour commencer le processus d’ajout d’un nouvel événement au calendrier.
 Règle de gestion
@@ -114,7 +114,7 @@ En cliquant sur le bouton "Ajouter un événement", une fenêtre modale ou un pa
 Le formulaire contient des champs vides pour les informations nécessaires (type, date, heure, participants).
 
 
-User Story Calendrier 12 : Sélectionner un Participant Individuel
+## User Story Calendrier 12 : Sélectionner un Participant Individuel
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir cocher un membre spécifique de l’équipe comme participant pour assigner précisément qui doit participer à un événement.
 Règle de gestion
@@ -124,7 +124,7 @@ Chaque membre est affiché avec une case à cocher à côté de son nom.
 En cochant un membre, celui-ci est ajouté comme participant pour l’événement en cours de création.
 
 
-User Story Calendrier 13 : Afficher une Confirmation Visuelle de l'Événement Créé
+## User Story Calendrier 13 : Afficher une Confirmation Visuelle de l'Événement Créé
 Valeur métier : 3
 En tant qu’utilisateur, je veux voir une confirmation visuelle rapide dans le calendrier pour vérifier que l’événement a bien été créé.
 Règle de gestion
@@ -134,7 +134,7 @@ Un message "Événement créé avec succès" apparaît brièvement après la cr�
 Le message disparaît automatiquement après quelques secondes.
 
 
-User Story Calendrier 14 : Voir les Détails de l’Événement dans le Calendrier
+## User Story Calendrier 14 : Voir les Détails de l’Événement dans le Calendrier
 Valeur métier : 4
 En tant que membre de l’équipe, je veux pouvoir cliquer sur un événement dans le calendrier pour afficher ses détails (type, heure, participants) sans avoir à quitter la vue du calendrier.
 Règle de gestion
@@ -144,7 +144,7 @@ En cliquant sur un événement, une fenêtre s'ouvre avec les détails de l’é
 Les détails incluent le type d’événement, l’heure, et la liste des participants.
 
 
-User Story Calendrier 15 : Recevoir une Notification de Rappel d’Événement
+## User Story Calendrier 15 : Recevoir une Notification de Rappel d’Événement
 Valeur métier : 4
 En tant que membre de l’équipe, je veux recevoir une notification de rappel avant l’événement pour ne pas oublier d’y participer.
 Règle de gestion
@@ -154,7 +154,7 @@ Chaque participant reçoit une notification de rappel 15 minutes avant l’heure
 La notification inclut le type d’événement, l’heure, et le lieu (si pertinent).
 
 
-User Story Calendrier 16 : Modifier un Événement Existant
+## User Story Calendrier 16 : Modifier un Événement Existant
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir modifier un événement déjà créé pour ajuster l’heure, le type ou les participants si nécessaire.
 Règle de gestion
@@ -165,7 +165,7 @@ En cliquant sur "Modifier", le formulaire d’événement s'ouvre avec les infor
 L’utilisateur peut ajuster les informations et sauvegarder les modifications.
 
 
-User Story Calendrier 17 : Supprimer un Événement
+## User Story Calendrier 17 : Supprimer un Événement
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir supprimer un événement du calendrier pour gérer les modifications d'emploi du temps.
 Règle de gestion
@@ -176,7 +176,7 @@ En cliquant sur "Supprimer", une boîte de confirmation s'affiche pour confirmer
 Une fois confirmé, l’événement est retiré du calendrier.
 
 
-User Story Calendrier 18 : Filtrer les Événements par Type
+## User Story Calendrier 18 : Filtrer les Événements par Type
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir filtrer les événements dans le calendrier pour ne voir que les tâches, réunions, ou visioconférences.
 Règle de gestion
@@ -186,7 +186,7 @@ Un bouton "Filtrer" permet de choisir les types d'événements à afficher (tâc
 En sélectionnant un type, le calendrier affiche uniquement les événements correspondants.
 
 
-User Story Calendrier 19 : Afficher un Indicateur de Disponibilité sur le Profil de chaque Membre
+## User Story Calendrier 19 : Afficher un Indicateur de Disponibilité sur le Profil de chaque Membre
 Valeur métier : 4
 En tant qu’utilisateur, je veux voir l'indicateur de disponibilité pour chaque membre (disponible, en réunion, absent) afin de prendre des décisions éclairées sur les assignations.
 Règle de gestion
@@ -196,7 +196,7 @@ Un indicateur de couleur ou une icône est affiché à côté du nom de chaque m
 L’indicateur se met à jour automatiquement en fonction des événements du calendrier.
 
 
-User Story Calendrier 20 : Recevoir une Alerte en cas de Conflit de Planification
+## User Story Calendrier 20 : Recevoir une Alerte en cas de Conflit de Planification
 Valeur métier : 4
 En tant qu’utilisateur, je veux être alerté si j’essaie de planifier un événement pour un membre déjà occupé pour éviter les conflits d’emploi du temps.
 Règle de gestion
@@ -206,7 +206,7 @@ Si un membre est déjà assigné à un autre événement au même moment, une al
 L’alerte propose de choisir une autre heure ou de retirer le membre du nouvel événement.
 
 
-User Story Calendrier 21 : Exporter l’Emploi du Temps Hebdomadaire
+## User Story Calendrier 21 : Exporter l’Emploi du Temps Hebdomadaire
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir exporter l’emploi du temps de l’équipe pour une semaine donnée en PDF pour un suivi hors ligne.
 Règle de gestion
@@ -216,7 +216,7 @@ Un bouton "Exporter la semaine" est disponible dans le calendrier.
 En cliquant, un fichier PDF est généré contenant l'emploi du temps de l'équipe pour la semaine sélectionnée.
 
 
-User Story Calendrier 22 : Activer/Désactiver les Notifications pour un Membre
+## User Story Calendrier 22 : Activer/Désactiver les Notifications pour un Membre
 Valeur métier : 3
 En tant que membre de l’équipe, je veux pouvoir activer ou désactiver mes notifications de rappel d’événement pour gérer mes préférences de notification.
 Règle de gestion
@@ -226,7 +226,7 @@ Un bouton "Activer/Désactiver Notifications" est disponible dans les paramètre
 En désactivant, le membre ne reçoit plus de rappels pour ses événements.
 
 
-User Story Calendrier 23 : Visualiser les Emplois du Temps de l’Équipe
+## User Story Calendrier 23 : Visualiser les Emplois du Temps de l’Équipe
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir visualiser les emplois du temps des membres de mon équipe afin de connaître leurs disponibilités sans pouvoir apporter de modifications.
 Règle de gestion
@@ -236,7 +236,7 @@ En accédant au calendrier, l’utilisateur peut voir les disponibilités (absen
 Les événements des autres membres apparaissent en lecture seule, sans possibilité de modification.
 
 
-User Story Calendrier 24 : Visualiser Mes Propres Événements dans le Calendrier
+## User Story Calendrier 24 : Visualiser Mes Propres Événements dans le Calendrier
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir voir mes propres événements dans le calendrier pour gérer mon emploi du temps.
 Règle de gestion
@@ -246,7 +246,7 @@ Le calendrier affiche les événements assignés à l’utilisateur avec des dé
 Les événements de l’utilisateur sont différenciés visuellement des événements des autres membres.
 
 
-User Story Calendrier 25 : Modifier Uniquement Mes Événements
+## User Story Calendrier 25 : Modifier Uniquement Mes Événements
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir modifier uniquement mes propres événements dans le calendrier afin de gérer mes disponibilités.
 Règle de gestion
@@ -256,7 +256,7 @@ En cliquant sur l’un de mes événements, une option "Modifier" est disponible
 Les événements des autres membres sont en lecture seule sans option de modification.
 
 
-User Story Calendrier 26 : Filtrer pour Afficher Uniquement Mes Événements
+## User Story Calendrier 26 : Filtrer pour Afficher Uniquement Mes Événements
 Valeur métier : 4
 En tant qu’utilisateur, je veux pouvoir filtrer le calendrier pour n'afficher que mes propres événements afin de simplifier la lecture de mon emploi du temps.
 Règle de gestion
@@ -266,7 +266,7 @@ Un bouton "Afficher uniquement mes événements" est disponible dans le calendri
 En activant ce filtre, seuls les événements auxquels l’utilisateur est assigné restent visibles dans le calendrier.
 
 
-User Story Calendrier 27 : Recevoir une Notification pour Mes Événements Uniquement
+## User Story Calendrier 27 : Recevoir une Notification pour Mes Événements Uniquement
 Valeur métier : 4
 En tant qu’utilisateur, je veux recevoir une notification de rappel uniquement pour mes propres événements afin de rester informé sans être distrait par les événements des autres.
 Règle de gestion
@@ -276,7 +276,7 @@ Avant chaque événement de l’utilisateur, une notification de rappel est envo
 Aucune notification n’est envoyée pour les événements auxquels l’utilisateur n’est pas assigné.
 
 
-User Story Compteurs 28 : Consulter le solde actuel de congés
+## User Story Compteurs 28 : Consulter le solde actuel de congés
 Valeur métier : 3 points
 
 En tant que salarié,
@@ -296,7 +296,7 @@ Action : Le salarié consulte la section « Solde de congés actuel ».
 Résultat attendu : La section affiche le solde de congés en jours restants, par exemple « 12 jours restants ».
 Mise à jour : Si une demande de congé est validée, le solde se met automatiquement à jour pour refléter la nouvelle valeur.
 
-User Story Compteurs 29 : Consulter le solde de congés à venir
+## User Story Compteurs 29 : Consulter le solde de congés à venir
 Valeur métier : 3 points
 
 En tant que salarié,
@@ -314,7 +314,7 @@ Tests d’acceptation
 Action : Le salarié consulte la section « Solde de congés à venir ».
 Résultat attendu : La section affiche le nombre de jours de congé disponibles à la fin de l’année.
 
-User Story Compteurs 30 : Afficher le compteur de congés en temps réel
+## User Story Compteurs 30 : Afficher le compteur de congés en temps réel
 Valeur métier : 5 points
 
 En tant que salarié,
@@ -333,7 +333,7 @@ Action : Le salarié consulte le compteur de congés en temps réel.
 Résultat attendu : Le compteur affiche les jours de congés disponibles et le solde prévisionnel.
 Validation : Lorsqu’un congé est validé, le compteur actualise automatiquement les jours restants.
 
-User Story Compteurs 31 : Consulter le solde de congés après validation d’une demande
+## User Story Compteurs 31 : Consulter le solde de congés après validation d’une demande
 Valeur métier : 4 points
 
 En tant que salarié,
