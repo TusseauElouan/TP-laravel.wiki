@@ -352,24 +352,7 @@ Action : L’utilisateur valide la demande.
 Résultat attendu : Le solde de congés est mis à jour et s’affiche dans le tableau de bord du salarié.
 Notification : Le salarié reçoit un message confirmant la mise à jour.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 32 : Recevoir une notification de mise à jour du solde
+## User Story Compteurs 32 : Recevoir une notification de mise à jour du solde
 Valeur métier : 3 points
 
 En tant que salarié,
@@ -387,17 +370,7 @@ Action : Un congé est validé ou le solde de congés est modifié.
 Résultat attendu : Le salarié reçoit une notification de mise à jour.
 Confirmation : En consultant la section « Notifications », le salarié voit le message indiquant la raison du changement.
 
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 33 : Afficher le solde de congés dans l’historique des demandes
+## User Story Compteurs 33 : Afficher le solde de congés dans l’historique des demandes
 Valeur métier : 4 points
 
 En tant que salarié,
@@ -414,23 +387,7 @@ Tests d’acceptation
 Action : Le salarié consulte chaque demande.
 Résultat attendu : Chaque demande affiche le solde au moment de la décision.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 34 : Calculer le solde de congés par période (mensuel, annuel)
+## User Story Compteurs 34 : Calculer le solde de congés par période (mensuel, annuel)
 Valeur métier : 4 points
 
 En tant que salarié,
@@ -446,19 +403,7 @@ Tests d’acceptation
 Action : Le salarié consulte les soldes par période.
 Résultat attendu : Chaque période indique les jours pris et restants.
 
-
-
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 35 : Voir un avertissement en cas de solde insuffisant
+## User Story Compteurs 35 : Voir un avertissement en cas de solde insuffisant
 Valeur métier : 5 points
 
 En tant que salarié,
@@ -475,25 +420,7 @@ Tests d’acceptation
 Action : Le salarié entre un nombre de jours supérieur à son solde.
 Résultat attendu : Un avertissement indique le solde insuffisant.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 36 : Consulter l’aperçu du solde après une demande en attente
+## User Story Compteurs 36 : Consulter l’aperçu du solde après une demande en attente
 Valeur métier : 3 points
 
 En tant que salarié,
@@ -510,18 +437,7 @@ Action : Le salarié consulte l’aperçu du solde.
 Résultat attendu : L’aperçu affiche le solde futur.
 
 
-
-
-
-
-
-
-
-
-
-
-
-User Story Compteurs 37 : Consulter le solde de congés sur plusieurs années
+## User Story Compteurs 37 : Consulter le solde de congés sur plusieurs années
 Valeur métier : 4 points
 
 En tant que salarié,
