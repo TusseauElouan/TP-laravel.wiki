@@ -1,8 +1,8 @@
-Users Stories
+# Users Stories
 
 Nomenclature:
 
-User Story <Module>  <Numéro> : <Nom du US>
+User Story "Module" "Numéro" : "Nom du US"
 
 ## User Story Calendrier 1 : Accéder à la Vue du Calendrier
 Valeur métier : 3
